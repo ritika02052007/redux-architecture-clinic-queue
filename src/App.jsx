@@ -1,6 +1,5 @@
 import { Component } from 'react';
 import { Header, PatientForm, QueueList, StatsBar, Toast, useOnline } from './components/Components';
-
 class ErrorBoundary extends Component {
   state = { failed: false };
   static getDerivedStateFromError() { return { failed: true }; }
